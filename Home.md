@@ -1,5 +1,3 @@
-# k8s-tui Documentation
-
 Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kubernetes resource manager.
 
 ## Table of Contents
