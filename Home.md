@@ -12,16 +12,16 @@ Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kuberne
 - [[Troubleshooting Guide]]
 
 ### Developer Guide
-- [[Developer/Architecture]]
-- [[Developer/Code-Structure]]
-- [[Developer/Contributing]]
-- [[Developer/Testing]]
-- [[Developer/Build-Process]]
+- [[Architecture Overview]]
+- [[Code Structure]]
+- [[Contributing Guide]]
+- [[Testing Guide]]
+- [[Build Process]]
 
 ### API & Plugins
-- [[API/Plugins]]
-- [[API/API-Reference]]
-- [[API/Extension-Points]]
+- [[Plugin System]]
+- [[API Reference]]
+- [[Extension Points]]
 
 ## Quick Links
 
@@ -33,7 +33,7 @@ Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kuberne
 
 If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[User-Guide/Navigation]] guide.
 
-For developers looking to contribute, check out the [[Developer/Contributing]] guide.
+For developers looking to contribute, check out the [[Contributing Guide]] guide.
 
 ## Support
 
