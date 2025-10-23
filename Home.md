@@ -31,7 +31,7 @@ Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kuberne
 
 ## Getting Started
 
-If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[User-Guide/Navigation]] guide.
+If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[Navigation Guide]] guide.
 
 For developers looking to contribute, check out the [[Contributing Guide]] guide.
 
