@@ -7,9 +7,9 @@ Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kuberne
 ### User Guide
 - [[Navigation Guide]]
 - [[Key Bindings Reference]]
-- [[User-Guide/Key-Bindings]]
-- [[User-Guide/Configuration]]
-- [[User-Guide/Troubleshooting]]
+- [[Configuration Guide]]
+- [[Resource Management]]
+- [[Troubleshooting Guide]]
 
 ### Developer Guide
 - [[Developer/Architecture]]
