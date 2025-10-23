@@ -39,4 +39,4 @@ For developers looking to contribute, check out the [[Developer/Contributing]] g
 
 - Report bugs or request features via [GitHub Issues](https://github.com/otavioCosta2110/k8s-tui/issues)
 - Ask questions in [GitHub Discussions](https://github.com/otavioCosta2110/k8s-tui/discussions)
-- Check the [[User-Guide/Troubleshooting]] guide for common issues
+- Check the [[Troubleshooting Guide]] guide for common issues
