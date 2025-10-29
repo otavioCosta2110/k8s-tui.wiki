@@ -27,6 +27,14 @@ Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kuberne
 - [Issues](https://github.com/otavioCosta2110/k8s-tui/issues)
 - [Discussions](https://github.com/otavioCosta2110/k8s-tui/discussions)
 
+## Key Features
+
+- **Multi-Cluster Management**: Manage multiple Kubernetes clusters simultaneously with isolated views
+- **Resource Management**: Create, read, update, and delete Kubernetes resources
+- **Plugin System**: Extend functionality with Lua plugins
+- **Terminal UI**: Intuitive keyboard-driven interface
+- **Real-time Updates**: Auto-refreshing resource views
+
 ## Getting Started
 
 If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[Navigation Guide]] guide.
