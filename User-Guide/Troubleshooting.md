@@ -1,3 +1,5 @@
+# Troubleshooting Guide
+
 This guide helps you resolve common issues when using k8s-tui.
 
 ## Connection Issues

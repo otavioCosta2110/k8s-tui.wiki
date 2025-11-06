@@ -1,3 +1,5 @@
+# Key Bindings Reference
+
 This comprehensive reference covers all keyboard shortcuts available in k8s-tui, organized by screen and context.
 
 ## Global Shortcuts

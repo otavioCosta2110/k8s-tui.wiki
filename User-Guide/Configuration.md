@@ -1,3 +1,5 @@
+# ⚙️ Configuration Guide
+
 k8s-tui is designed to work out-of-the-box with standard Kubernetes configurations, but offers several customization options.
 
 ## Kubernetes Configuration
@@ -28,8 +30,6 @@ k8s-tui uses the standard Kubernetes configuration files and environment variabl
 
 k8s-tui supports managing multiple Kubernetes clusters simultaneously with isolated views and plugin managers.
 
-To manage multiple clusters:
-
 ##### Command Line Configuration
 
 Specify multiple kubeconfig files:
@@ -40,7 +40,9 @@ k8s-tui --kubeconfig ~/.kube/cluster1 --kubeconfig ~/.kube/cluster2
 
 # Or using environment variable
 export KUBECONFIG=~/.kube/cluster1:~/.kube/cluster2
+k8s-tui
 ```
+
 ##### Dynamic Cluster Addition
 
 While running k8s-tui:
@@ -65,8 +67,9 @@ All clusters share the same plugin directory:
 ```bash
 # Set plugin directory (shared across clusters)
 k8s-tui --plugin-dir ./my-plugins --kubeconfig cluster1 --kubeconfig cluster2
-#### Context Switching
 ```
+
+#### Context Switching
 
 Switch between contexts using kubectl:
 

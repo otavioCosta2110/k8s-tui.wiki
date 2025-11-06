@@ -1,48 +1,58 @@
-Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kubernetes resource manager.
+# k8s-tui Documentation
 
-## Table of Contents
+Welcome to the comprehensive documentation for k8s-tui, a terminal-based Kubernetes resource manager with multi-cluster support.
 
-### User Guide
-- [[Navigation Guide]]
-- [[Key Bindings Reference]]
-- [[Configuration Guide]]
-- [[Resource Management]]
-- [[Troubleshooting Guide]]
+## 📚 Table of Contents
 
-### Developer Guide
-- [[Architecture Overview]]
-- [[Code Structure]]
-- [[Contributing Guide]]
-- [[Testing Guide]]
-- [[Build Process]]
+### 🚀 User Guide
+- [[User-Guide/Navigation|Navigation Guide]] - Learn how to navigate the interface
+- [[User-Guide/Resource-Management|Resource Management]] - Manage Kubernetes resources
+- [[User-Guide/Key-Bindings|Key Bindings]] - Keyboard shortcuts and commands
+- [[User-Guide/Configuration|Configuration]] - Setup and customization
+- [[User-Guide/Troubleshooting|Troubleshooting]] - Common issues and solutions
 
-### API & Plugins
-- [[Plugin System]]
-- [[API Reference]]
-- [[Extension Points]]
+### 🛠️ Developer Guide
+- [[Development|Development Guide]] - Getting started with development
+- [[Developer/Architecture|Architecture]] - System design and components
+- [[Developer/Code-Structure|Code Structure]] - Project organization
+- [[Developer/Contributing|Contributing]] - How to contribute
+- [[Developer/Testing|Testing]] - Testing guidelines
+- [[Developer/Build-Process|Build Process]] - Building and packaging
 
-## Quick Links
+### 🔌 API & Plugins
+- [[API/Plugins|Plugins]] - Plugin development guide
+- [[API/API-Reference|API Reference]] - Complete API documentation
+- [[API/Extension-Points|Extension Points]] - Extending the application
 
-- [GitHub Repository](https://github.com/otavioCosta2110/k8s-tui)
-- [Issues](https://github.com/otavioCosta2110/k8s-tui/issues)
-- [Discussions](https://github.com/otavioCosta2110/k8s-tui/discussions)
+## 🔗 Quick Links
 
-## Key Features
+- [🏠 GitHub Repository](https://github.com/otavioCosta2110/k8s-tui)
+- [🐛 Issues](https://github.com/otavioCosta2110/k8s-tui/issues)
+- [💬 Discussions](https://github.com/otavioCosta2110/k8s-tui/discussions)
+- [📖 README](../README.md)
 
-- **Multi-Cluster Management**: Manage multiple Kubernetes clusters simultaneously with isolated views
-- **Resource Management**: Create, read, update, and delete Kubernetes resources
-- **Plugin System**: Extend functionality with Lua plugins
-- **Terminal UI**: Intuitive keyboard-driven interface
-- **Real-time Updates**: Auto-refreshing resource views
+## ✨ Key Features
 
-## Getting Started
+- **🌐 Multi-Cluster Management**: Manage multiple Kubernetes clusters simultaneously with isolated views
+- **⚡ Resource Management**: Create, read, update, and delete Kubernetes resources
+- **🔧 Plugin System**: Extend functionality with Lua plugins
+- **💻 Terminal UI**: Intuitive keyboard-driven interface
+- **🔄 Real-time Updates**: Auto-refreshing resource views
 
-If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[Navigation Guide]] guide.
+## 🚀 Getting Started
 
-For developers looking to contribute, check out the [[Contributing Guide]] guide.
+If you're new to k8s-tui, start with the [Quick Start](../README.md#quick-start) in the main README, then explore the [[User-Guide/Navigation|Navigation Guide]].
 
-## Support
+For multi-cluster setups, see [[User-Guide/Configuration#multiple-clusters|Multi-Cluster Configuration]].
+
+For developers looking to contribute, check out the [[Developer/Contributing|Contributing Guide]].
+
+## 🆘 Support
 
 - Report bugs or request features via [GitHub Issues](https://github.com/otavioCosta2110/k8s-tui/issues)
 - Ask questions in [GitHub Discussions](https://github.com/otavioCosta2110/k8s-tui/discussions)
-- Check the [[Troubleshooting Guide]] guide for common issues
+- Check the [[User-Guide/Troubleshooting|Troubleshooting Guide]] for common issues
+
+---
+
+> **💡 Tip**: This documentation is automatically synced from the main repository. Check the `docs/` directory for the latest updates!

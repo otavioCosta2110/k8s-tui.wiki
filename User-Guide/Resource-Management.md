@@ -1,3 +1,5 @@
+# Resource Management
+
 This guide covers how to view, create, edit, and delete Kubernetes resources using k8s-tui.
 
 ## Viewing Resources

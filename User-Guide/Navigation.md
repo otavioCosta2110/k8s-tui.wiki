@@ -1,3 +1,5 @@
+# 🧭 Navigation Guide
+
 k8s-tui uses a tab-based interface for navigating between different Kubernetes resource types and managing your clusters.
 
 ## Multi-Cluster Navigation
@@ -33,8 +35,8 @@ Within each cluster, navigate resource types using tabs:
 
 ### Switching Resource Tabs
 
-- `Tab`: Move to next tab
-- `Shift + Tab`: Move to previous tab
+- `Tab`: Move to next resource tab
+- `Shift + Tab`: Move to previous resource tab
 - `1-9`: Jump directly to tab number (if available)
 
 ## Screen Transitions
