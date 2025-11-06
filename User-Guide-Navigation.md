@@ -7,8 +7,9 @@ k8s-tui uses a tab-based interface for navigating between different Kubernetes r
 When managing multiple clusters, a cluster tab bar appears at the top:
 
 - **Cluster 1, Cluster 2, etc.**: Switch between configured clusters
+- `F1-F3`: Quick cluster switching (up to 3 clusters)
 - `Ctrl + N`: Add a new cluster dynamically
-- `Ctrl + Left/Right`: Navigate cluster tabs
+- `Left`/`Right`: Navigate cluster tabs
 
 Each cluster maintains its own:
 - Namespace context
